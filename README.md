@@ -4,4 +4,4 @@ Gosto do que parece simples. Menos passos, menos texto, menos dúvida. E cuido d
 
 [<kbd>&nbsp;Portfólio&nbsp;↗&nbsp;</kbd>](https://luizmarcolino.cc)&nbsp;
 [<kbd>&nbsp;LinkedIn&nbsp;↗&nbsp;</kbd>](https://linkedin.com/in/luizmarcolino)&nbsp;
-[<kbd>&nbsp;E-mail&nbsp;</kbd>](mailto:luiizmarcoliino@gmail.com)
+[<kbd>&nbsp;E-mail&nbsp;</kbd>](mailto:ola@luizmarcolino.cc)
